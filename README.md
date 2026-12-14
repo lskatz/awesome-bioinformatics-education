@@ -85,6 +85,7 @@ Places where you can directly earn a certificate or where real students are earn
 * [Genomic epidemiology workshops from bioinformatics.ca](https://bioinformatics.ca/workshops/previous-workshops/)
   * [Genomic epidemiology workshop 2023](https://bioinformatics.ca/workshops-all/2023-infectious-disease-genomic-epidemiology/)
   * [Genomic epidemiology workshop 2021](https://bioinformaticsdotca.github.io/IDE_2021)  
+* [Guess the Animal Game](https://guesstheanimalgame.com/) - Interactive browser game teaching lowest-common-ancestor phylogenetic reasoning across a 365-species Linnaean taxonomy tree ([MIT taxonomy dataset](https://github.com/soler-yang/animal-taxonomy-365)).
 
 ### Galaxy
 
