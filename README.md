@@ -120,6 +120,7 @@ and
 [Bard](https://bard.google.com/).
 
 * [BGPT](https://github.com/connerlambden/bgpt-mcp) - An evidence-quality API for scientific paper search. Returns structured fields per paper including methods, sample size, results, limitations, conflicts of interest, and quality scores. Works via REST, Python, and MCP.
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open public-health and clinical learning platform offering 60 browser-private medical calculators, 52 evidence-based specialty quizzes, 5 Agent Skills, and a zero-auth read-only MCP endpoint (`https://healthvietnam.com/mcp`) for educational reference.
 
 ### Microbial bioinformatics
 
