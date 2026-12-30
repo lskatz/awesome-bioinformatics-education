@@ -120,6 +120,7 @@ and
 [Bard](https://bard.google.com/).
 
 * [BGPT](https://github.com/connerlambden/bgpt-mcp) - An evidence-quality API for scientific paper search. Returns structured fields per paper including methods, sample size, results, limitations, conflicts of interest, and quality scores. Works via REST, Python, and MCP.
+* [Labweave MCP](https://github.com/founden-bot/labweave-mcp) - Keyless MCP server and REST API for querying published commercial sequencing and CRO rates (72 sequencing providers, 306 commercial labs), university core facility prices, and wet-lab validation timelines (https://labweave.co/assistants).
 
 ### Microbial bioinformatics
 
